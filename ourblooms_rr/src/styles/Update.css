@@ -1,0 +1,145 @@
+
+.update-page {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 48px;
+  box-sizing: border-box;
+}
+
+.update-container {
+  width: 100%;
+  max-width: 650px;
+  background-color: #ffffff;
+  padding: 55px 65px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.update-logo {
+  width: 250px;
+  height: auto;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+.update-container .heading1 {
+  color: #302923;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.update-description {
+  color: #595959;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.update-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  text-align: left;
+}
+
+.update-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.update-field label {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #302923;
+}
+
+.update-field input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #cccccc;
+  border-radius: 0;
+  background-color: #ffffff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  color: #302923;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.update-field input:focus {
+  border-color: #D17D98;
+}
+
+.update-field input::placeholder {
+  color: #999999;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+}
+
+.update-form .yellow-button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.update-form .yellow-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.update-message {
+  color: #302923;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.update-container .auth-links {
+  margin-top: 25px;
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+}
+
+.update-container .auth-links p {
+  color: #302923;
+}
+
+.update-container .auth-links a {
+  color: #D17D98;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.update-container .auth-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .update-page {
+    padding: 40px 24px;
+  }
+
+  .update-container {
+    max-width: 100%;
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .update-page {
+    padding: 25px 16px;
+  }
+
+  .update-container {
+    padding: 30px 20px;
+  }
+
+  .update-logo {
+    width: 150px;
+  }
+}

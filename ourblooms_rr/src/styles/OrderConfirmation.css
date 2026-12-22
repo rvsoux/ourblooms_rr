@@ -1,0 +1,78 @@
+
+.confirmation-page {
+    width: 100%;
+    min-height: 500px;
+    padding: 60px 48px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.confirmation-page > .eyebrow {
+    margin-bottom: 15px;
+}
+
+.confirmation-page > h1 {
+    margin-bottom: 15px;
+}
+
+.confirmation-page > .paragraph1 {
+    margin-bottom: 40px;
+}
+
+.confirmation-details {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    padding: 35px;
+    background-color: white;
+    text-align: left;
+}
+
+.confirmation-details h2 {
+    margin-bottom: 25px;
+}
+
+.confirmation-details > p {
+    margin-bottom: 20px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+}
+
+.confirmation-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+}
+
+.confirmation-details h3 {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+.confirmation-address {
+    margin-top: 30px;
+}
+
+.confirmation-address h3 {
+    border: none;
+    padding: 0;
+}
+
+.confirmation-address p {
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+@media (max-width: 799px) {
+    .confirmation-page {
+        padding: 40px 20px;
+    }
+
+    .confirmation-details {
+        padding: 25px 20px;
+    }
+}

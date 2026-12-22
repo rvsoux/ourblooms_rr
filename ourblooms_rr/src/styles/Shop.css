@@ -37,6 +37,7 @@
     height: 350px;
     object-fit: cover;
     display: block;
+    border-radius: 10px;
     margin-bottom: 18px;
 }
 

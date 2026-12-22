@@ -12,6 +12,7 @@ import SignUp from './components/Page/SignUp'
 import LogIn from './components/Page/LogIn'
 import Forgot from './components/Page/Forgot'
 import Update from './components/Page/Update'
+import MyOrders from './components/Page/MyOrders'
 
 import Shop from './components/Shop/Shop'
 import Cart from './components/Cart/Cart'
@@ -37,6 +38,8 @@ function App() {
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/order-confirmation/:id" element={<OrderConfirmation />} />
 
+        <Route path="/my-orders" element={<><MyOrders /><Footer /></>} />
+
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<LogIn />} />
         <Route path="/forgot-password" element={<Forgot />} />
@@ -47,3 +50,4 @@ function App() {
 }
 
 export default App
+

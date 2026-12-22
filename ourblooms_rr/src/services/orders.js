@@ -3,9 +3,20 @@ import supabase from '../supabase'
 
 // Create a new order
 export async function createOrder(customer, items, total) {
+  const { data: userData, error: userError } =
+    await supabase.auth.getUser()
+
+  if (userError || !userData.user) {
+    return {
+      data: null,
+      error: userError || new Error('Please log in.')
+    }
+  }
+
   const { data: order, error: orderError } = await supabase
     .from('orders')
     .insert({
+      user_id: userData.user.id,
       customer_name: customer.name,
       email: customer.email,
       phone: customer.phone,
@@ -47,3 +58,26 @@ export async function getOrderById(id) {
 
   return { data, error }
 }
+
+// Get all orders for the logged-in customer
+export async function getMyOrders() {
+  const { data: userData, error: userError } =
+    await supabase.auth.getUser()
+
+  if (userError || !userData.user) {
+    return {
+      data: null,
+      error: userError || new Error('Please log in.')
+    }
+  }
+
+  const { data, error } = await supabase
+    .from('orders')
+    .select('*, order_items(*, products(name))')
+    .eq('user_id', userData.user.id)
+    .order('created_at', { ascending: false })
+
+  return { data, error }
+}
+
+

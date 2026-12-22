@@ -1,0 +1,64 @@
+
+.my-orders {
+  padding: 60px 8%;
+  min-height: 70vh;
+  background: #f5f5f5;
+}
+
+.my-orders > .heading1 {
+  margin-bottom: 30px;
+}
+
+.my-order-card {
+  margin: 25px 0;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+}
+
+.my-order-card > p {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  color: #555555;
+}
+
+.my-order-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eeeeee;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+}
+
+.order-address {
+  margin-top: 20px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+}
+
+.no-orders {
+  margin: 25px 0;
+}
+
+.my-orders .yellow-button {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .my-orders {
+    padding: 40px 6%;
+  }
+
+  .my-order-card {
+    padding: 18px;
+  }
+
+  .my-order-item {
+    font-size: 13px;
+  }
+}
+
